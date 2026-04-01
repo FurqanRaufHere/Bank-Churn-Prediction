@@ -9,7 +9,7 @@ A full-stack Machine Learning application that predicts whether a bank customer 
 | Item | Details |
 |------|---------|
 | **Task** | Binary Classification |
-| **Target** | `Churn` — `1` if customer churned, `0` otherwise |
+| **Target** | `Churn` -> `1` if customer churned, `0` otherwise |
 | **Model** | Random Forest Classifier |
 | **Accuracy** | 86.35% |
 | **ROC-AUC** | 0.8544 |
